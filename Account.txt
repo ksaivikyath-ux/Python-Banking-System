@@ -1,0 +1,4 @@
+Acc_holder name: Vikyath
+Age: 18
+Account Number: 7630137
+Account Balance: 10000

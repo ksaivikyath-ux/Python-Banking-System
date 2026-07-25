@@ -1,0 +1,4 @@
+Deposited - 5000Deposited - -5000Withdrawn - -5Withdrawn - 7500Deposited - 12000Withdrawn - 20000Deposited - 20000
+Withdrawn - 4000
+Deposited - 12000
+Withdrawn - 10000
